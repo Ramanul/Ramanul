@@ -1,8 +1,22 @@
 # Alexandru Stanciu — Publimag
 
-Construiesc aplicații web gratuite, local-first, fără reclame și fără conturi.
+I build free, local-first web apps, with no ads and no accounts.
 
-*I build free, local-first web apps, with no ads and no accounts.*
+## Projects
+
+- [Glimmer / Luminița](https://luminita.publimag.ro) — a quiet bedtime ritual for kids
+- [izz.ro](https://izz.ro) — news aggregator with visible sources
+- [Workflow Tree](https://github.com/Ramanul/workflow-tree)
+- [Contract Desk RO](https://github.com/Ramanul/contract-desk-ro)
+
+## Links
+
+- https://publimag.ro
+- https://luminita.publimag.ro
+
+---
+
+Construiesc aplicații web gratuite, local-first, fără reclame și fără conturi.
 
 ## Proiecte
 
